@@ -1,0 +1,201 @@
+
+:host {
+	display: block;
+}
+
+.valentine {
+	min-height: 100vh;
+	display: grid;
+	place-items: center;
+	background: radial-gradient(circle at top, #ffe9f3 0%, #ffc1dd 35%, #ff9fc6 70%, #ff6fa9 100%);
+	padding: 32px 16px;
+}
+
+.card {
+	position: relative;
+	width: min(520px, 92vw);
+	height: min(420px, 80vh);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 18px;
+	background: rgba(255, 255, 255, 0.7);
+	border-radius: 28px;
+	box-shadow: 0 20px 60px rgba(255, 111, 169, 0.45);
+	border: 2px solid #fff;
+	backdrop-filter: blur(6px);
+	overflow: hidden;
+}
+
+.sparkles {
+	position: absolute;
+	top: 18px;
+	right: 24px;
+	color: #ff5fa2;
+	font-size: 18px;
+	display: flex;
+	gap: 10px;
+	opacity: 0.9;
+}
+
+.hearts {
+	position: absolute;
+	bottom: 18px;
+	left: 24px;
+	display: flex;
+	gap: 12px;
+	font-size: 20px;
+}
+
+.envelope {
+	position: relative;
+	width: min(320px, 70vw);
+	height: min(220px, 45vh);
+	display: grid;
+	place-items: center;
+}
+
+.envelope__back {
+	position: absolute;
+	inset: 0;
+	background: #fff;
+	border-radius: 16px;
+	border: 3px solid #ff76b6;
+	box-shadow: 0 18px 30px rgba(255, 111, 169, 0.35);
+}
+
+.envelope__paper {
+	position: absolute;
+	width: 85%;
+	height: 80%;
+	background: #fff7fb;
+	border-radius: 12px;
+	border: 2px dashed #ff9fc6;
+	display: grid;
+	place-items: center;
+	text-align: center;
+	padding: 16px;
+	color: #d9468b;
+	z-index: 2;
+}
+
+.envelope__front {
+	position: absolute;
+	inset: 0;
+	border-radius: 16px;
+	background: linear-gradient(135deg, #ffc1dd 0%, #ff8fc0 60%, #ff6fa9 100%);
+	clip-path: polygon(0 100%, 100% 100%, 100% 0, 50% 38%, 0 0);
+	border: 3px solid #ff76b6;
+	z-index: 3;
+}
+
+.message {
+	text-align: center;
+	color: #d9468b;
+}
+
+.message h1 {
+	font-size: clamp(24px, 4vw, 32px);
+	margin: 0 0 8px;
+	font-weight: 700;
+}
+
+.message p {
+	margin: 0;
+	font-size: clamp(14px, 2.4vw, 16px);
+	color: #ff5fa2;
+}
+
+.main-view {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 18px;
+}
+
+.actions {
+	display: flex;
+	gap: 16px;
+	justify-content: center;
+	margin-top: 12px;
+}
+
+.btn {
+	border: none;
+	border-radius: 999px;
+	padding: 10px 22px;
+	font-size: 16px;
+	font-weight: 700;
+	cursor: pointer;
+	transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+	box-shadow: 0 8px 18px rgba(255, 111, 169, 0.35);
+}
+
+.btn--yes {
+	background: #ff5fa2;
+	color: #fff;
+}
+
+.btn--yes:hover {
+	background: #ff3f93;
+}
+
+.btn--no {
+	background: #fff;
+	color: #ff5fa2;
+	border: 2px solid #ff9fc6;
+}
+
+.gif-view {
+	text-align: center;
+	padding: 4px 12px 16px;
+}
+
+.gif-view h2 {
+	margin: 0 0 12px;
+	font-size: clamp(18px, 3.4vw, 22px);
+	color: #ff5fa2;
+}
+
+.gif-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+	gap: 12px;
+	width: min(420px, 85vw);
+}
+
+.gif-grid img {
+	width: 100%;
+	height: 120px;
+	object-fit: cover;
+	border-radius: 16px;
+	border: 2px solid #ffd1e6;
+	box-shadow: 0 10px 20px rgba(255, 111, 169, 0.25);
+}
+
+.btn--secondary {
+	margin-top: 16px;
+	background: #fff;
+	color: #ff5fa2;
+	border: 2px solid #ff9fc6;
+}
+
+.envelope__seal {
+	position: absolute;
+	bottom: 115px;
+	font-size: clamp(28px, 6vw, 34px);
+	z-index: 4;
+	filter: drop-shadow(0 6px 10px rgba(255, 111, 169, 0.4));
+}
+
+@media (max-width: 480px) {
+	.card {
+		height: auto;
+		padding: 24px 12px 40px;
+	}
+
+	.envelope {
+		height: 200px;
+	}
+}
